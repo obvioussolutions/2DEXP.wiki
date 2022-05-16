@@ -15,6 +15,9 @@ Next, find the marginal CDFs using the tail distribution formula:
 
 ![9](https://user-images.githubusercontent.com/48917933/168696498-62504a7d-c1da-4a14-a02e-b7b0a0c7baeb.jpg)
 
+Then, one can deduce for the joint CDF:
+
+
 
 
 
