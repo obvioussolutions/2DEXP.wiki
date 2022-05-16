@@ -22,3 +22,5 @@ Thus, the distribution can be written as:
 ![5](https://user-images.githubusercontent.com/48917933/168685819-082db3c9-56c6-41eb-8721-8eb7d53118f0.jpg)
 
 
+
+
